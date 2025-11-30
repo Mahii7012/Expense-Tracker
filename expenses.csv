@@ -1,0 +1,46 @@
+id,date,category,amount,description
+1,2025-09-02,Subscriptions,598.68,Spotify
+2,2025-09-04,Transport,156.75,Bus Ticket
+3,2025-09-05,Subscriptions,353.45,Gym Membership
+4,2025-09-06,Academics,763.63,Textbook
+5,2025-09-09,Subscriptions,44.51,Spotify
+6,2025-09-10,Food,364.57,Dinner with friends
+7,2025-09-10,Utilities,63.13,Laundry Service
+8,2025-09-13,Transport,795.89,Train Ticket home
+9,2025-09-18,Academics,573.08,Photocopies
+10,2025-09-19,Transport,406.84,Metro Card Recharge
+11,2025-09-19,Food,58.33,Coffee Break
+12,2025-09-21,Food,332.99,Snacks
+13,2025-09-27,Social,944.40,Concert Pass
+14,2025-09-29,Food,921.82,Canteen Lunch
+15,2025-09-30,Food,202.93,Pizza Night
+16,2025-10-04,Social,710.02,Party Contribution
+17,2025-10-05,Social,701.37,Concert Pass
+18,2025-10-05,Social,687.12,Concert Pass
+19,2025-10-07,Academics,125.45,Stationery
+20,2025-10-09,Utilities,809.52,Laundry Service
+21,2025-10-13,Subscriptions,499.73,Spotify
+22,2025-10-14,Academics,119.82,Notebooks
+23,2025-10-18,Food,637.77,Pizza Night
+24,2025-10-18,Transport,496.06,Shared Auto
+25,2025-10-20,Social,936.43,Club Entry Fee
+26,2025-10-23,Utilities,817.58,Internet Bill
+27,2025-10-23,Food,66.19,Snacks
+28,2025-10-24,Food,37.38,Grocery shopping
+29,2025-10-28,Social,99.23,Birthday Gift
+30,2025-10-29,Academics,801.39,Photocopies
+31,2025-11-01,Food,518.23,Dinner with friends
+32,2025-11-03,Food,20.08,Canteen Lunch
+33,2025-11-03,Food,304.57,Canteen Lunch
+34,2025-11-04,Academics,225.59,Notebooks
+35,2025-11-05,Academics,904.38,Textbook
+36,2025-11-07,Utilities,60.10,Mobile Recharge
+37,2025-11-08,Social,111.96,Birthday Gift
+38,2025-11-13,Social,145.41,Movie Ticket
+39,2025-11-14,Food,105.15,Dinner with friends
+40,2025-11-15,Academics,499.04,Stationery
+41,2025-11-17,Academics,311.93,Notebooks
+42,2025-11-20,Subscriptions,530.86,Netflix
+43,2025-11-20,Utilities,433.24,Internet Bill
+44,2025-11-24,Social,197.68,Movie Ticket
+45,2025-11-29,Transport,758.55,Metro Card Recharge
